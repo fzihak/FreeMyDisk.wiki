@@ -1,0 +1,1 @@
+[FreeMyDisk](https://github.com/fzihak/FreeMyDisk) · [Website](https://freemydisk.vercel.app) · [Releases](https://github.com/fzihak/FreeMyDisk/releases) · [Discussions](https://github.com/fzihak/FreeMyDisk/discussions) · [Report a bug](https://github.com/fzihak/FreeMyDisk/issues/new?template=bug_report.yml) · GPL-3.0
