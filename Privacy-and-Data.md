@@ -19,6 +19,7 @@ When you accept an update, the installer is downloaded from the same GitHub rele
 | Data | Location |
 | :--- | :--- |
 | Crash-safe journal and Audit Log history | `%APPDATA%\app.freemydisk.desktop\journal.db` |
+| Duplicate scan cache: hashes, paths, sizes and dates of files already checked, so repeat scans are faster | `%APPDATA%\app.freemydisk.desktop\hash_cache.db` |
 | Lock file that prevents two cleanups at once | `%APPDATA%\app.freemydisk.desktop\locks\` |
 | Settings (theme, language, safety defaults) | The app's WebView data in `%LOCALAPPDATA%\app.freemydisk.desktop\` |
 
