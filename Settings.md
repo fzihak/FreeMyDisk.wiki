@@ -1,6 +1,8 @@
 # Settings
 
-Open **Settings** from the sidebar.
+Open **Settings** from the bottom of the sidebar.
+
+![FreeMyDisk Settings with theme, language, updates and cleaning defaults](https://raw.githubusercontent.com/wiki/fzihak/FreeMyDisk/images/app-settings.webp)
 
 ## Cleaning & safety defaults
 

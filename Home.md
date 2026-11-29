@@ -14,7 +14,7 @@ FreeMyDisk is a free, open-source disk cleaner for **Windows 10 and 11**. It fin
 | :--- | :--- |
 | Install, update or uninstall FreeMyDisk | [[Installation and Updates]] |
 | Free up space in the next five minutes | [[Getting Started]] |
-| Learn what each tool does | [[Tools Guide]] |
+| Learn what each tool does, with screenshots | [[Tools Guide]] |
 | Understand why FreeMyDisk can't lose your files | [[Safety Model]] |
 | Change the theme, language or deletion defaults | [[Settings]] |
 | Script cleanups from PowerShell or a scheduled task | [[Command Line Interface]] |

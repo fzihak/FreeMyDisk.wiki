@@ -2,10 +2,23 @@
 
 **[Home](Home)**
 
-**Using FreeMyDisk**
+**Get started**
 - [Installation and Updates](Installation-and-Updates)
 - [Getting Started](Getting-Started)
+
+**Tools**
 - [Tools Guide](Tools-Guide)
+- [Dashboard](Dashboard)
+- [Deep Cleanup](Deep-Cleanup)
+- [Space Visualizer](Space-Visualizer)
+- [Large Files](Large-Files)
+- [Duplicate Files](Duplicate-Files)
+- [Privacy Cleaner](Privacy-Cleaner)
+- [Apps and Leftovers](Apps-and-Leftovers)
+- [Startup Apps](Startup-Apps)
+- [System Maintenance](System-Maintenance)
+- [Windows Optimizer](Windows-Optimizer)
+- [Audit Log and History](Audit-Log-and-History)
 - [Settings](Settings)
 
 **Trust**
@@ -24,4 +37,4 @@
 
 ---
 
-[⬇ Download](https://github.com/fzihak/FreeMyDisk/releases/latest) · [▶ Demo](https://youtu.be/op6uni2hn6s)
+[⬇ Download](https://github.com/fzihak/FreeMyDisk/releases/latest) · [▶ Demo](https://youtu.be/op6uni2hn6s) · [📖 Website docs](https://freemydisk.vercel.app/docs)
