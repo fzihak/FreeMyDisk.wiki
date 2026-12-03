@@ -22,8 +22,11 @@ When you accept an update, the installer is downloaded from the same GitHub rele
 | Duplicate scan cache: hashes, paths, sizes and dates of files already checked, so repeat scans are faster | `%APPDATA%\app.freemydisk.desktop\hash_cache.db` |
 | Lock file that prevents two cleanups at once | `%APPDATA%\app.freemydisk.desktop\locks\` |
 | Settings (theme, language, safety defaults) | The app's WebView data in `%LOCALAPPDATA%\app.freemydisk.desktop\` |
+| App log (`freemydisk.log`, rotated at 2 MB) and interface errors | `%LOCALAPPDATA%\FreeMyDisk\logs\` |
+| Crash reports | `%LOCALAPPDATA%\FreeMyDisk\crash_reports\` |
+| Backups of registry keys removed as app leftovers (`.reg` files) | `%APPDATA%\FreeMyDisk\registry_backups\` |
 
-Everything stays on your PC. To remove it, uninstall and choose to delete the application data, or delete these folders yourself.
+Everything stays on your PC; logs and crash reports are never sent anywhere. To remove it, uninstall and choose to delete the application data, or delete these folders yourself.
 
 ## Screenshots and bug reports
 

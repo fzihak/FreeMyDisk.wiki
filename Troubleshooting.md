@@ -16,6 +16,9 @@ The app is running and holds its files open, so FreeMyDisk skips them to stay sa
 **An item says "needs administrator rights"**
 Some locations, such as the Windows Update cache, belong to the system. Clean them from Deep Cleanup or System Maintenance and accept the Windows UAC prompt.
 
+**"Trash Route Failed": the Recycle Bin refused some items**
+FreeMyDisk lists every refused item with the reason: in use by another program, needs administrator rights, or the Recycle Bin cannot take it (for example a file larger than the Recycle Bin). Close the program that uses the files and choose **Retry Recycle Bin**, choose **Delete permanently** (this cannot be undone), or choose **Keep all**. You can close the dialog at any time with its button, the X or Esc; closing it keeps the files.
+
 **My disk has no more free space after a cleanup**
 Cleaned files are in the Recycle Bin, so they still use space. Empty the Recycle Bin from the Dashboard once you are sure you don't need anything back.
 
@@ -50,3 +53,4 @@ The check needs access to `github.com`. A firewall, proxy or offline PC can bloc
 
 - Search or ask in [Discussions → Q&A](https://github.com/fzihak/FreeMyDisk/discussions/categories/q-a).
 - [Open a bug report](https://github.com/fzihak/FreeMyDisk/issues/new?template=bug_report.yml) with your FreeMyDisk version (Settings → About), your Windows version and the exact steps. Please blur personal file names in screenshots.
+- From 1.0.2, FreeMyDisk writes a log to `%LOCALAPPDATA%\FreeMyDisk\logs\freemydisk.log`. Attaching it helps a lot. It contains file paths, so remove anything personal first.

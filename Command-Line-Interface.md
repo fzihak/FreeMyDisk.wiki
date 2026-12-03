@@ -4,12 +4,9 @@ The installer ships `freemydisk-cli.exe`: the same engine as the app, for script
 
 ## Where it is
 
-`freemydisk-cli.exe` sits in the install folder:
+`freemydisk-cli.exe` sits in the install folder: `C:\Program Files\FreeMyDisk\freemydisk-cli.exe`.
 
-| Install type | Path |
-| :--- | :--- |
-| Current user only | `%LOCALAPPDATA%\FreeMyDisk\freemydisk-cli.exe` |
-| All users | `C:\Program Files\FreeMyDisk\freemydisk-cli.exe` |
+Versions up to 1.0.1 could also be installed for one user, in `%LOCALAPPDATA%\FreeMyDisk`. Updating to 1.0.2 or newer moves FreeMyDisk to Program Files.
 
 The installer doesn't add it to `PATH`. To call it as `freemydisk-cli` from any folder, add the install folder to your user `PATH`, or set an alias in your PowerShell profile:
 
