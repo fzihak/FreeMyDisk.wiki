@@ -25,7 +25,7 @@ FreeMyDisk is a free, open-source disk cleaner for **Windows 10 and 11**. It fin
 
 ## At a glance
 
-- **122 cleanup rules** for Windows, browsers, apps, developer tools and AI caches. Each shows its risk level, owner app and exact size.
+- **119 cleanup rules** for Windows, browsers, apps, developer tools and AI caches. Each shows its risk level, owner app and exact size.
 - **11 tools in one app:** Dashboard, Deep Cleanup, Space Visualizer, Large Files, Duplicates, Privacy Cleaner, Apps & Leftovers, Startup Apps, Maintenance & Optimizer, Emergency Rescue and Audit Log.
 - **Safe by design:** Recycle Bin first, a crash-safe journal, protected system paths, files in use are skipped.
 - **Private:** no ads, no accounts, no telemetry. The only network request is the update check.

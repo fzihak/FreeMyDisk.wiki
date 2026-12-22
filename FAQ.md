@@ -13,7 +13,7 @@ No. There is no telemetry, no analytics and no account. The only network request
 Windows 10 and Windows 11, 64-bit.
 
 ### How is it different from Windows Disk Cleanup or Storage Sense?
-Those tools only cover Windows' own files. FreeMyDisk also covers browsers, apps, developer tools and AI caches with 122 rules. It also finds large files and duplicates, shows a treemap, and tells you which app owns each item and how risky it is to remove.
+Those tools only cover Windows' own files. FreeMyDisk also covers browsers, apps, developer tools and AI caches with 119 rules. It also finds large files and duplicates, shows a treemap, and tells you which app owns each item and how risky it is to remove.
 
 ### How is it different from CCleaner and similar cleaners?
 FreeMyDisk has no registry "fixes", no scare warnings, no bundled offers and no telemetry. It explains every item before removing it, sends everything to the Recycle Bin by default, and its code is open for anyone to review.

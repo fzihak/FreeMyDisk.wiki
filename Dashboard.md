@@ -10,7 +10,7 @@ The ring on the left shows how full the selected drive is, with used, total and 
 
 ## Smart Junk Cleaner
 
-This card runs all 122 cleanup rules in the background when the app starts and shows how much **Clean Now** can remove.
+This card runs all 119 cleanup rules in the background when the app starts and shows how much **Clean Now** can remove.
 
 - **Clean Now** cleans the curated default set: safe, rebuildable caches such as browser caches, app caches and logs, crash dumps, thumbnails and Windows Update downloads. It never selects AI models, package stores or app data. It is the same set that **Smart Select** ticks in [[Deep Cleanup]].
 - If an app holds files open, the card says so, for example *"506 MB more needs chrome closed"*. Close that app, or use **Close all & unlock** in Deep Cleanup, to include it.

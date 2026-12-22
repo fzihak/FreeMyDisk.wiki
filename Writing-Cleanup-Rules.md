@@ -2,7 +2,7 @@
 
 Every cleanup in Deep Cleanup comes from a **rule**: a small TOML file that says where an app keeps rebuildable data and how to remove it safely. You don't write any Rust and you don't touch the engine.
 
-FreeMyDisk ships 122 rules. If an app you use leaves junk behind, a rule for it is about 20 lines and makes a great first pull request.
+FreeMyDisk ships 119 rules. If an app you use leaves junk behind, a rule for it is about 20 lines and makes a great first pull request.
 
 ## Where rules live
 

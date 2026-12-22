@@ -7,7 +7,7 @@ FreeMyDisk has 11 tools, grouped in the sidebar under **Storage**, **Privacy** a
 | Tool | Use it to… |
 | :--- | :--- |
 | [[Dashboard]] | See how full your drives are and clean the safe junk with one click. Includes **Emergency Rescue** for a nearly full drive |
-| [[Deep Cleanup]] | Review all 122 cleanup rules, plus developer project artifacts and AI models, and choose exactly what goes |
+| [[Deep Cleanup]] | Review all 119 cleanup rules, plus developer project artifacts and AI models, and choose exactly what goes |
 | [[Space Visualizer]] | See where the space went with a treemap and a list of heavy folders |
 | [[Large Files]] | Find the biggest files on every drive and move the ones you don't need to the Recycle Bin |
 | [[Duplicate Files]] | Find byte-identical copies and keep exactly one of each |

@@ -10,7 +10,7 @@ When FreeMyDisk opens, the **Dashboard** shows:
 
 
 - how full each drive is (select `C:`, `D:` … to switch drives);
-- **Smart Junk Cleaner:** how much can be cleaned right now, after checking all 122 rules;
+- **Smart Junk Cleaner:** how much can be cleaned right now, after checking all 119 rules;
 - what needs more from you, for example *"470 MB more needs chrome closed"* or *"2.9 MB more needs administrator rights"*;
 - the Recycle Bin, memory and free-space status.
 

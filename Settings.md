@@ -25,13 +25,14 @@ System exclusions (Windows, Program Files, system files) are always active and c
 
 ## Language
 
-FreeMyDisk is available in 9 languages:
+FreeMyDisk is available in 10 languages:
 
 | | | |
 | :--- | :--- | :--- |
 | English | বাংলা (Bangla) | Deutsch |
 | Español | Français | 日本語 |
-| 한국어 | Português (Brasil) | 简体中文 |
+| 한국어 | Português (Brasil) | Русский |
+| 简体中文 | | |
 
 Missing or awkward translations? See [Translations in CONTRIBUTING.md](https://github.com/fzihak/FreeMyDisk/blob/main/CONTRIBUTING.md#9-translations).
 

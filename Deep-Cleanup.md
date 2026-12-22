@@ -14,7 +14,7 @@ Deep Cleanup has three tabs: **System & Application Cleaners**, **Developer Proj
 | :--- | :--- |
 | **Total cleanable** | Everything all rules found, with each file counted once even when several rules match it |
 | **Selected** | What the ticked rules will remove, in bytes and files |
-| **Rules with data** | How many of the 122 rules found something |
+| **Rules with data** | How many of the 119 rules found something |
 | **Locked by apps** | Rules whose files are held open by a running app |
 
 ### Apps holding files open
